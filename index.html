@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list </title>
+    <!-- style css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body>
+    <h2 id="demo">hello world!</h2>
+    <button data-align="left" data-color="red" id="red" class="mouse">red</button>
+    <button data-align="center" data-color="blue" id="blue" class="mouse">blue</button>
+    <button data-align="right" data-color="yellow" id="yellow" class="mouse">yellow</button>
+
+    
+    <div class="container mt-5 pt-5">
+        <div class="row">
+            <div class="col-md-10 m-auto">
+                <h3 class="text-center">To Do List</h3>
+                <form id="form-valid">
+                    <input type="text" id="task" class="form-control my-3" placeholder="Enter your task" name="works">
+                    <input type="submit" value="Enter" class="btn btn-success btn-block">
+                </form>
+                <ul id="result">
+
+                </ul>
+
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+    <script src="js/jquery.slim.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+</body>
+
+</html>
